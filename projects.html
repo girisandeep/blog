@@ -72,6 +72,37 @@ permalink: /projects/
   font-family: 'Inter', system-ui, sans-serif;
 }
 .project-link:hover { color: #92400E; text-decoration: underline; }
+.apps-section { padding-top: 3.5rem; }
+.apps-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #1C1917;
+  margin-bottom: 0.5rem;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.apps-intro {
+  font-family: 'Lora', serif;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #4B5563;
+  margin-bottom: 2rem;
+}
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 1.25rem;
+}
+.app-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid #E7E0D5;
+  border-radius: 10px;
+}
+.app-card .project-title { font-size: 1.1rem; margin-bottom: 0.5rem; }
+.app-card .project-body { flex: 1; }
+.app-links { display: flex; flex-wrap: wrap; column-gap: 1.1rem; }
 @media (max-width: 640px) {
   .project-entry { grid-template-columns: 1fr; gap: 0.75rem; padding: 2rem 0; }
 }
@@ -174,6 +205,76 @@ permalink: /projects/
         </div>
       </div>
     </div>
+
+    <section class="apps-section">
+      <h2 class="apps-heading">Apps and Tools</h2>
+      <p class="apps-intro">Smaller things I have built, each to do one job well.</p>
+      <div class="apps-grid">
+        <div class="app-card">
+          <h3 class="project-title">QRStream</h3>
+          <div class="project-body"><p>Moves files between phones and computers using only a screen and a camera. A file becomes a stream of QR codes, and fountain codes fill in any the camera misses. No network, cables or accounts.</p></div>
+          <div class="app-links">
+            <a href="https://qrstream.io/" class="project-link" target="_blank" rel="noopener" aria-label="QRStream: Website">Website →</a>
+            <a href="https://apps.apple.com/app/id6840530219" class="project-link" target="_blank" rel="noopener" aria-label="QRStream: App Store">App Store →</a>
+            <a href="https://play.google.com/store/apps/details?id=com.cloudxlab.qrstream" class="project-link" target="_blank" rel="noopener" aria-label="QRStream: Google Play">Google Play →</a>
+          </div>
+        </div>
+        <div class="app-card">
+          <h3 class="project-title">Folio</h3>
+          <div class="project-body"><p>A calm, private ebook reader for EPUB, PDF, text and Markdown, with highlights, notes and read aloud. PDFs are reflowed to fit the phone screen.</p></div>
+          <div class="app-links">
+            <a href="https://folioreader.io/" class="project-link" target="_blank" rel="noopener" aria-label="Folio: Website">Website →</a>
+            <a href="https://apps.apple.com/app/folio-read-epub-pdf/id6838171539" class="project-link" target="_blank" rel="noopener" aria-label="Folio: App Store">App Store →</a>
+            <a href="https://play.google.com/store/apps/details?id=io.folioreader.app" class="project-link" target="_blank" rel="noopener" aria-label="Folio: Google Play">Google Play →</a>
+          </div>
+        </div>
+        <div class="app-card">
+          <h3 class="project-title">ConvertPDFtoBook</h3>
+          <div class="project-body"><p>Converts academic papers and PDFs into well-structured EPUBs for e-readers, keeping equations, tables, figures and footnotes intact. Works with arXiv links too.</p></div>
+          <div class="app-links">
+            <a href="https://convertpdftobook.com/" class="project-link" target="_blank" rel="noopener" aria-label="ConvertPDFtoBook: Website">Website →</a>
+          </div>
+        </div>
+        <div class="app-card">
+          <h3 class="project-title">pdf2epub</h3>
+          <div class="project-body"><p>The open-source converter behind ConvertPDFtoBook. A Python tool that works out the structure of each PDF page and rebuilds it as a reflowable EPUB, on your own machine.</p></div>
+          <div class="app-links">
+            <a href="https://github.com/girisandeep/pdf2epub" class="project-link" target="_blank" rel="noopener" aria-label="pdf2epub: GitHub">GitHub →</a>
+            <a href="https://pypi.org/project/pdf2epub3/" class="project-link" target="_blank" rel="noopener" aria-label="pdf2epub: PyPI">PyPI →</a>
+          </div>
+        </div>
+        <div class="app-card">
+          <h3 class="project-title">Prompter Camera</h3>
+          <div class="project-body"><p>A teleprompter that records, in the browser. The script sits close to the lens, follows your voice as you read, and never appears in the video.</p></div>
+          <div class="app-links">
+            <a href="https://promptercamera.com/" class="project-link" target="_blank" rel="noopener" aria-label="Prompter Camera: Open the app">Open the app →</a>
+          </div>
+        </div>
+        <div class="app-card">
+          <h3 class="project-title">Pause</h3>
+          <div class="project-body"><p>A quiet breathing timer. The sun rises over a lake as you breathe in and sinks as you breathe out. No account, ads or tracking.</p></div>
+          <div class="app-links">
+            <a href="https://cloudxlab.github.io/pause/" class="project-link" target="_blank" rel="noopener" aria-label="Pause: Website">Website →</a>
+            <a href="https://apps.apple.com/us/app/pause-breathe-with-the-sun/id6846521325" class="project-link" target="_blank" rel="noopener" aria-label="Pause: App Store">App Store →</a>
+            <a href="https://play.google.com/store/apps/details?id=com.cloudxlab.pause" class="project-link" target="_blank" rel="noopener" aria-label="Pause: Google Play">Google Play →</a>
+          </div>
+        </div>
+        <div class="app-card">
+          <h3 class="project-title">Thumbwheel Piano</h3>
+          <div class="project-body"><p>A round piano you play with one thumb. It has 12 instruments, lessons that light up the next key, and recording, so your own tune can become a lesson.</p></div>
+          <div class="app-links">
+            <a href="https://play.google.com/store/apps/details?id=com.cloudxlab.thumbwheelpiano" class="project-link" target="_blank" rel="noopener" aria-label="Thumbwheel Piano: Google Play">Google Play →</a>
+          </div>
+        </div>
+        <div class="app-card">
+          <h3 class="project-title">Cows &amp; Bulls</h3>
+          <div class="project-body"><p>The classic pen-and-paper number game. Find the hidden number by deduction: a new one every day, solo games, duels with the computer, or two players on one phone.</p></div>
+          <div class="app-links">
+            <a href="https://cloudxlab.github.io/cowbulls/" class="project-link" target="_blank" rel="noopener" aria-label="Cows &amp; Bulls: Website">Website →</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
   </div>
 </div>
