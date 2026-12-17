@@ -10,7 +10,7 @@ baseurl: ""
 
 author:
   name: Sandeep Giri
-  # email omitted — rendered via JS in contact.html to prevent harvesting
+  # email deliberately omitted; visitors use the form in contact.html
   linkedin: "https://www.linkedin.com/in/girisandeep/"
   github: "https://github.com/girisandeep"
   twitter: "https://x.com/sandeepgiri"
@@ -18,6 +18,9 @@ author:
 cloudxlab_url: "https://cloudxlab.com/"
 terno_url: "https://terno.ai/"
 calendly_url: "https://calendly.com/sandeepgiri/30min"
+
+# Contact form (formspree.io); the ID is public by design
+formspree_id: "xrpklvry"
 
 # Giscus comments — fill in repo_id and category_id from https://giscus.app
 # Steps: 1) enable Discussions on github.com/girisandeep/blog (Settings → Features)

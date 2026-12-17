@@ -67,6 +67,56 @@ permalink: /contact/
   color: #1C1917;
   font-family: 'Inter', system-ui, sans-serif;
 }
+.contact-form { margin-bottom: 2rem; }
+.contact-form label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #57534E;
+  margin-bottom: 0.35rem;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.8rem;
+  margin-bottom: 1.1rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1C1917;
+  background: #fff;
+  border: 1px solid #A8A29E;
+  border-radius: 8px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.contact-form textarea { resize: vertical; }
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible,
+.contact-form button:focus-visible { outline: 2px solid #B45309; outline-offset: 2px; }
+.contact-form button {
+  padding: 0.7rem 1.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+  background: #B45309;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.contact-form button:hover { background: #92400E; }
+.contact-form button:disabled { opacity: 0.6; cursor: default; }
+.contact-trap { position: absolute; left: -9999px; }
+.contact-status {
+  min-height: 1.5em;
+  margin: 0.8rem 0 0;
+  font-size: 0.9rem;
+  color: #3F6212;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.contact-status--error { color: #B91C1C; }
 @media (max-width: 768px) {
   .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
 }
@@ -99,25 +149,44 @@ permalink: /contact/
       </div>
 
       <div>
-        <div id="js-email-row" class="contact-item" style="cursor:pointer" role="link" tabindex="0">
-          <div class="contact-icon">&#9993;</div>
-          <div>
-            <div class="contact-label">Email</div>
-            <div class="contact-value" id="js-email-val">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div>
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/{{ site.formspree_id }}" method="POST">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+          <label for="cf-email">Your email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="6" required></textarea>
+          <div class="contact-trap" aria-hidden="true">
+            <label for="cf-gotcha">Leave this empty</label>
+            <input id="cf-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
           </div>
-        </div>
+          <button type="submit">Send message</button>
+          <p id="cf-status" class="contact-status" role="status"></p>
+        </form>
         <script>
         (function() {
-          var a = ['san','dee','pgi','ri'].join('');
-          var b = String.fromCharCode(64);
-          var c = ['gm','ai','l'].join('') + String.fromCharCode(46) + 'com';
-          var addr = a + b + c;
-          var row  = document.getElementById('js-email-row');
-          var val  = document.getElementById('js-email-val');
-          if (!row || !val) return;
-          val.textContent = addr;
-          row.addEventListener('click', function() { window.location.href = 'mai'+'lto:'+addr; });
-          row.addEventListener('keydown', function(e) { if (e.key==='Enter') window.location.href = 'mai'+'lto:'+addr; });
+          var form = document.getElementById('contact-form');
+          if (!form || !window.fetch) return; // without fetch the form posts normally
+          var status = document.getElementById('cf-status');
+          var button = form.querySelector('button');
+          form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            button.disabled = true;
+            status.className = 'contact-status';
+            status.textContent = 'Sending...';
+            fetch(form.action, {
+              method: 'POST',
+              body: new FormData(form),
+              headers: { 'Accept': 'application/json' }
+            }).then(function(r) {
+              if (!r.ok) throw new Error('HTTP ' + r.status);
+              form.reset();
+              status.textContent = 'Thank you. Your message has been sent.';
+            }).catch(function() {
+              status.className = 'contact-status contact-status--error';
+              status.textContent = 'Sorry, your message could not be sent. Please try again, or reach me on LinkedIn.';
+            }).then(function() { button.disabled = false; });
+          });
         })();
         </script>
 
@@ -172,7 +241,7 @@ permalink: /contact/
         <div style="margin-top:2rem;padding:1.5rem;background:#F5F1EA;border-radius:12px;border:1px solid #E7E0D5">
           <p style="font-size:0.82rem;color:#A8A29E;margin:0;line-height:1.6;font-family:'Lora',serif">
             For media enquiries, academic collaborations or enterprise AI discussions,
-            email is the best way to reach me. I am also open to speaking at conferences
+            the form above is the best way to reach me. I am also open to speaking at conferences
             and educational institutions on topics related to AI, education and
             entrepreneurship.
           </p>
