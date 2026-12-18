@@ -91,3 +91,5 @@ exclude:
   - .jekyll-cache
   - README.md
   - dev_notes.md
+  - sandeep_*.md   # private planning notes and scripts
+  - re.sh
