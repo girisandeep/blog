@@ -116,6 +116,15 @@ permalink: /essays/
 
     {% assign categories = "AI and Human Thinking,Learning by Inventing,Building Terno AI,Agentic Systems,Founder Journey,Education and Careers,Beyond Common Sense" | split: "," %}
 
+    <a href="{{ '/book' | relative_url }}" style="display:flex;align-items:center;gap:1.25rem;padding:1rem 1.25rem;margin-bottom:2.5rem;border:1px solid #E7E0D5;border-radius:8px;text-decoration:none;color:inherit;background:#FFFBF5;">
+      <img src="{{ '/assets/book/cover.jpg' | relative_url }}" alt="" style="width:54px;border-radius:3px;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+      <span>
+        <span style="display:block;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#B45309;">Free ebook</span>
+        <span style="display:block;font-weight:700;color:#1C1917;">The Stars Are Closer Than You Think</span>
+        <span style="display:block;font-family:'Lora',serif;font-size:0.9rem;color:#6B7280;">195 short pieces on learning, building and living. Download the PDF or EPUB →</span>
+      </span>
+    </a>
+
     <div class="filter-bar">
       <span class="filter-btn active" data-filter="all">All Essays</span>
       {% for cat in categories %}

@@ -1,0 +1,149 @@
+---
+layout: default
+title: The Stars Are Closer Than You Think
+description: A free ebook of stories and ideas on learning, building and living — 195 short pieces by Sandeep Giri.
+permalink: /book/
+---
+
+<style>
+.book-page { padding: 3rem 0 6rem; }
+.book-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+.book-cover img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+  box-shadow: 0 18px 40px rgba(28, 25, 23, 0.25);
+}
+.book-intro {
+  font-family: 'Lora', serif;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #44403C;
+}
+.book-intro p { margin: 0 0 1.1rem; }
+.book-intro blockquote {
+  margin: 1.5rem 0;
+  padding-left: 1.2rem;
+  border-left: 3px solid #B45309;
+  font-style: italic;
+  color: #57534E;
+}
+.book-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 2rem 0 0.6rem;
+}
+.book-btn {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.7rem 1.3rem;
+  border-radius: 6px;
+  text-decoration: none;
+  border: 1.5px solid #B45309;
+  color: #B45309;
+  background: white;
+  transition: all 150ms ease;
+}
+.book-btn.primary { background: #B45309; color: white; }
+.book-btn:hover { background: #92400E; border-color: #92400E; color: white; }
+.book-meta {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: #A8A29E;
+}
+.book-chapters { margin-top: 3.5rem; border-top: 1px solid #E7E0D5; }
+.book-chapter {
+  display: grid;
+  grid-template-columns: 220px 1fr auto;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #E7E0D5;
+  align-items: baseline;
+}
+.book-chapter-title { font-weight: 700; color: #1C1917; }
+.book-chapter-blurb { font-family: 'Lora', serif; color: #57534E; font-size: 0.95rem; }
+.book-chapter-count {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.75rem;
+  color: #A8A29E;
+  white-space: nowrap;
+}
+.book-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #A8A29E;
+  margin: 3.5rem 0 0.5rem;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+@media (max-width: 760px) {
+  .book-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .book-cover { max-width: 240px; margin: 0 auto; }
+  .book-chapter { grid-template-columns: 1fr; gap: 0.2rem; }
+}
+</style>
+
+<header class="page-header">
+  <div class="container-wide">
+    <div class="page-label">Book</div>
+    <h1 class="page-title">The Stars Are Closer Than You Think</h1>
+    <p class="page-description">
+      Stories and ideas on learning, building and living. Free to read and share.
+    </p>
+  </div>
+</header>
+
+<div class="book-page">
+  <div class="container-wide">
+    <div class="book-grid">
+      <div class="book-cover">
+        <img src="{{ '/assets/book/cover.jpg' | relative_url }}" alt="Cover of The Stars Are Closer Than You Think by Sandeep Giri">
+      </div>
+
+      <div>
+        <div class="book-intro">
+          <p>
+            For the past few years I have been writing short pieces about whatever I was thinking about:
+            a question my son asked, an interview that surprised me, a lesson from a failed startup,
+            what AI can and cannot do. This book collects 195 of them, grouped into seven themes.
+          </p>
+          <p>
+            The title comes from the story that opens the book. In class 11, in a small village in Uttar Pradesh,
+            I had doubts about H. C. Verma's <em>Concepts of Physics</em> and no one to ask. So I wrote to him.
+            He wrote back.
+          </p>
+          <blockquote>
+            If you don't ask, the answer is anyway 'No'. The stars are closer than you think.
+          </blockquote>
+        </div>
+
+        <div class="book-downloads">
+          <a class="book-btn primary" href="{{ '/assets/book/the-stars-are-closer-than-you-think.pdf' | relative_url }}" download>Download PDF</a>
+          <a class="book-btn" href="{{ '/assets/book/the-stars-are-closer-than-you-think.epub' | relative_url }}" download>Download EPUB</a>
+        </div>
+        <div class="book-meta">177 pages · 36,000 words · PDF for reading and printing, EPUB for Apple Books, Kobo and other e-readers</div>
+      </div>
+    </div>
+
+    <div class="book-section-label">Inside the book</div>
+    <div class="book-chapters">
+      <div class="book-chapter"><span class="book-chapter-title">Roots</span><span class="book-chapter-blurb">A village, a physics book, IIT Roorkee and the first jobs.</span><span class="book-chapter-count">22 pieces</span></div>
+      <div class="book-chapter"><span class="book-chapter-title">How We Learn</span><span class="book-chapter-blurb">On curiosity, teaching, and why inventing beats memorizing.</span><span class="book-chapter-count">34 pieces</span></div>
+      <div class="book-chapter"><span class="book-chapter-title">Parents and Children</span><span class="book-chapter-blurb">What a son, a nephew and my own parents taught me.</span><span class="book-chapter-count">20 pieces</span></div>
+      <div class="book-chapter"><span class="book-chapter-title">Work, Hiring and Teams</span><span class="book-chapter-blurb">Two decades of hiring, interviewing, managing and being managed.</span><span class="book-chapter-count">39 pieces</span></div>
+      <div class="book-chapter"><span class="book-chapter-title">Building Things</span><span class="book-chapter-blurb">Startups, products, failures and the decisions in between.</span><span class="book-chapter-count">15 pieces</span></div>
+      <div class="book-chapter"><span class="book-chapter-title">Thinking About AI</span><span class="book-chapter-blurb">What machines can and can't do, and what that means for us.</span><span class="book-chapter-count">26 pieces</span></div>
+      <div class="book-chapter"><span class="book-chapter-title">Life and Mind</span><span class="book-chapter-blurb">Small observations about people, habits, belief and the mind.</span><span class="book-chapter-count">39 pieces</span></div>
+    </div>
+  </div>
+</div>
