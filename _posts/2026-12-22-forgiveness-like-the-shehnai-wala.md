@@ -7,6 +7,8 @@ excerpt: >
   I want to be like the Shehnai Wala from Panchayat. Not in the sense of intervening in other people's affairs, but in his extraordinary capacity for forgiveness.
 ---
 
+<img src="{{ '/assets/images/posts/forgiveness-like-the-shehnai-wala.jpg' | relative_url }}" alt="The Shehnai Wala from Panchayat" style="display:block;width:100%;max-height:560px;object-fit:contain;margin:0 auto 2rem;border-radius:8px;">
+
 I want to be like the Shehnai Wala from *Panchayat*. Not in the sense of intervening in other people's affairs, but in his extraordinary capacity for forgiveness.
 
 In one of the episodes of Season 5 of *Panchayat*, the Shehnai Wala makes a remark to Sachiv Ji about his relationship with Rinki. Sachiv Ji loses his temper and breaks what is perhaps the most precious possession of the Shehnai Wala: his shehnai.
